@@ -804,6 +804,8 @@ MonoBehaviour:
   gameOver: 0
   explosionParticle: {fileID: 1871198894}
   dirtParticle: {fileID: 965315378}
+  jumpSound: {fileID: 8300000, guid: 113ee460fadc340e4957a7404a9fbb27, type: 3}
+  crashSound: {fileID: 8300000, guid: e7ee25a47d63b46cdaf65480d62b405c, type: 3}
 --- !u!65 &1281604163
 BoxCollider:
   m_ObjectHideFlags: 0
