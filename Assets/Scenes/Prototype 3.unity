@@ -585,6 +585,7 @@ MonoBehaviour:
   gravityModifier: 2.5
   IsOnGround: 0
   gameOver: 0
+  explosionParticle: {fileID: 1871198894}
 --- !u!65 &1281604163
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -699,12 +700,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9125212449759046732, guid: cb7cd9b0c56a24d49a40784bd3203ae6, type: 3}
+      propertyPath: InheritVelocityModule.enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9125212449759046732, guid: cb7cd9b0c56a24d49a40784bd3203ae6, type: 3}
       propertyPath: InitialModule.startColor.maxColor.b
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9125212449759046732, guid: cb7cd9b0c56a24d49a40784bd3203ae6, type: 3}
       propertyPath: InitialModule.startColor.maxColor.g
-      value: 0.63857037
+      value: 0.3973509
       objectReference: {fileID: 0}
     - target: {fileID: 9125212449759046732, guid: cb7cd9b0c56a24d49a40784bd3203ae6, type: 3}
       propertyPath: InitialModule.startColor.maxColor.r
@@ -718,6 +723,11 @@ PrefabInstance:
 --- !u!4 &1871198893 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3303195482613169217, guid: cb7cd9b0c56a24d49a40784bd3203ae6, type: 3}
+  m_PrefabInstance: {fileID: 1871198892}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &1871198894 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 9125212449759046732, guid: cb7cd9b0c56a24d49a40784bd3203ae6, type: 3}
   m_PrefabInstance: {fileID: 1871198892}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1951714420
